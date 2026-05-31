@@ -58,6 +58,8 @@ dependencies {
     ksp(libs.androidx.room.compiler)
 
     implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.material.icons)
+
 
     implementation(libs.androidx.lifecycle.viewmodel.compose)
 
